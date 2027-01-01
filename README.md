@@ -27,9 +27,9 @@ lancini generate
 It's useful to note that:
 
 - All data (output) will be stored to a `data` folder inside the project
-- `lancini generate` can be interrupted and run again as it stores all found palindromes continuously (in batches), and will not store any duplicate palindromes on re-runs.
+- `lancini generate` can be interrupted and run again as it stores all found palindromes continuously (in batches), and will not store any duplicate palindrome/phrase pairs on re-runs.
 - Palindromes will be stored within a `csv` file with two columns: the generated "palindrome" (no space between words) and the corresponding phrase in Spanish as it was matched in the corpus.
-- Note that it's plausible that a generated palindrome has more than one associated phrase, but the tool only generates the longest one. Try to break down palindrome phrases if you suspect it's possible ;-)
+- Each matching word split gets its own row. For example, `ala` matches `ala`, `al a` and `a la`. Splits made entirely of single letters are skipped. Rerunning the generator adds missing splits for previously saved palindromes.
 
 ## Contributing
 
